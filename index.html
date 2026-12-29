@@ -1,0 +1,570 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Z. M. Raian Ahsan | EEE undergraduate at IUT</title>
+<meta name="description" content="Personal website of Z. M. Raian Ahsan, electrical and electronic engineering undergraduate at the Islamic University of Technology (IUT), Bangladesh.">
+<meta name="theme-color" content="#ebdabc">
+<link rel="canonical" href="https://raian-ahsan.github.io/">
+<meta name="author" content="Z. M. Raian Ahsan">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://raian-ahsan.github.io/">
+<meta property="og:title" content="Z. M. Raian Ahsan">
+<meta property="og:description" content="EEE undergraduate at IUT. Electronics, power and circuit simulation.">
+<meta property="og:image" content="https://github.com/raian-ahsan.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M9 1v30M16 1v30M23 1v30M1 9h30M1 16h30M1 23h30' stroke='%23234234' stroke-width='3'/%3E%3Crect x='5' y='5' width='22' height='22' rx='3' fill='%23234234'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfilePage","mainEntity":{"@type":"Person","name":"Z. M. Raian Ahsan","alternateName":"Raian Ahsan","url":"https://raian-ahsan.github.io/","image":"https://github.com/raian-ahsan.png","description":"Electrical and electronic engineering undergraduate at the Islamic University of Technology, Bangladesh.","affiliation":{"@type":"CollegeOrUniversity","name":"Islamic University of Technology","url":"https://www.iutoic-dhaka.edu/"},"alumniOf":{"@type":"EducationalOrganization","name":"Rajuk Uttara Model College"},"knowsAbout":["Power electronics","Power systems","Renewable energy","Circuit simulation","Competitive programming"],"sameAs":["https://www.linkedin.com/in/raian-ahsan","https://github.com/raian-ahsan","https://orcid.org/0009-0004-7334-6034"]}}
+</script>
+<style>
+@font-face { font-family: Newsreader; src: url(https://cdn.jsdelivr.net/npm/@fontsource-variable/newsreader@6.0.2/files/newsreader-latin-opsz-normal.woff2) format("woff2"); font-weight: 200 800; font-display: swap; }
+@font-face { font-family: "Libre Baskerville"; src: url(https://cdn.jsdelivr.net/npm/@fontsource-variable/libre-baskerville@6.0.1/files/libre-baskerville-latin-wght-normal.woff2) format("woff2"); font-weight: 400 700; font-display: swap; }
+:root {
+  --paper: #f7ead7; --sand: #ebdabc; --card: #fdf6ea; --ink: #1a1714; --soft: #5d5248;
+  --peach: #ff9a62; --rust: #b14a1a; --green: #234234; --round: 1.4rem;
+  --head: Newsreader, Georgia, serif;
+}
+* { box-sizing: border-box; margin: 0; }
+html { color-scheme: light; -webkit-text-size-adjust: 100%; }
+body { font: 1rem/1.75 "Libre Baskerville", Georgia, serif; letter-spacing: .01em; color: var(--ink); background: var(--paper); }
+img, canvas, svg { display: block; }
+.wrap { width: min(100% - 2.75rem, 68rem); margin-inline: auto; }
+h1, h2, h3 { font-family: var(--head); font-weight: 420; font-optical-sizing: auto; letter-spacing: -.018em; line-height: 1.06; text-wrap: balance; }
+h1 { font-size: clamp(2.9rem, 7vw, 5.4rem); }
+h2 { font-size: clamp(2.1rem, 4.4vw, 3.2rem); }
+h3 { font-size: 1.55rem; line-height: 1.2; }
+h1:focus { outline: none; }
+.big { font: 400 clamp(1.3rem, 2.3vw, 1.65rem)/1.42 var(--head); letter-spacing: -.005em; text-wrap: pretty; }
+strong { font-weight: 700; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .3em; }
+a:hover { color: var(--rust); }
+:focus-visible { outline: 3px solid var(--rust); outline-offset: 3px; }
+.skip { position: absolute; left: -99rem; background: #fff; padding: .6rem 1rem; z-index: 9; }
+.skip:focus { left: 1rem; top: 1rem; }
+
+button, .btn { font: 400 1rem/1.4 "Libre Baskerville", Georgia, serif; letter-spacing: .02em; color: var(--ink); cursor: pointer; }
+.btn, #toggle, .show { display: inline-block; text-decoration: none; padding: .85rem 1.7rem; border: 1.5px solid var(--ink); border-radius: .75rem; background: transparent; transition: background .2s, border-color .2s; }
+.btn:hover, #toggle:hover, .show:hover { color: var(--ink); background: var(--sand); }
+.hero .cta .btn:first-child, .ft .btn, .btn.dark { background: var(--peach); border-color: var(--peach); }
+.hero .cta .btn:first-child:hover, .ft .btn:hover, .btn.dark:hover { background: #ffb083; border-color: #ffb083; }
+.cta { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 2.2rem; }
+
+/* pages */
+.js .page:not(.now) { display: none; }
+.block, .edu, .lab, .aboutg { padding-block: clamp(3.8rem, 8vw, 6.5rem); }
+.phero { padding-block: clamp(3.5rem, 8vw, 6rem) 0; }
+.phero .big { margin-top: 1.1rem; max-width: 26em; color: var(--soft); }
+.split { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .6rem 2rem; }
+
+/* header and menu */
+.top { position: sticky; top: 0; z-index: 5; background: var(--sand); }
+.nav { position: relative; display: flex; justify-content: space-between; align-items: center; min-height: 4.6rem; }
+.name { font: 500 1.45rem/1 var(--head); letter-spacing: -.01em; text-decoration: none; }
+#menu { display: grid; gap: 7px; width: 3.2rem; padding: .95rem .7rem; margin-right: -.7rem; border: 0; border-radius: .75rem; background: none; }
+#menu:hover { background: var(--paper); }
+#menu span { height: 2px; background: var(--ink); transition: transform .2s, opacity .2s; }
+#menu[aria-expanded=true] span:nth-child(1) { transform: translateY(9px) rotate(45deg); }
+#menu[aria-expanded=true] span:nth-child(2) { opacity: 0; }
+#menu[aria-expanded=true] span:nth-child(3) { transform: translateY(-9px) rotate(-45deg); }
+#nav { position: absolute; top: calc(100% + .6rem); right: 0; width: min(24rem, 100%); background: var(--card); border-radius: var(--round); box-shadow: 0 1.5rem 3.5rem rgba(84, 58, 24, .28); padding: .8rem; max-height: calc(100vh - 6.5rem); overflow: auto; }
+#nav .wrap { width: 100%; }
+#nav a { display: block; text-decoration: none; padding: .75rem 1.1rem; border-radius: .9rem; }
+#nav strong { display: block; font: 450 1.45rem/1.25 var(--head); }
+#nav a span { color: var(--soft); font-size: .9rem; }
+#nav a:hover, #nav a[aria-current] { background: var(--sand); color: var(--ink); }
+
+/* home */
+.hero { display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; gap: 2rem; min-height: min(42rem, 82vh); padding-block: 3rem 4.5rem; }
+.board { overflow: hidden; }
+.intro { position: relative; z-index: 1; }
+.role { margin-top: 1.4rem; font: 400 clamp(1.25rem, 2.1vw, 1.55rem)/1.35 var(--head); color: var(--rust); }
+.intro > p:not([class]) { margin-top: .9rem; max-width: 30em; color: var(--soft); }
+.chip { position: relative; aspect-ratio: 1; width: 100%; }
+.chip svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.tr path { fill: none; stroke: #dcc59c; stroke-width: 4; stroke-linejoin: round; }
+.tr circle { fill: var(--paper); stroke: #dcc59c; stroke-width: 4; }
+.pi rect { fill: #c9ad7c; }
+.disc { fill: var(--card); }
+.pu path { fill: none; stroke: var(--peach); stroke-width: 5; stroke-linecap: round; stroke-dasharray: 5 200; stroke-dashoffset: 6; opacity: 0; }
+.chip img { position: absolute; inset: 30.5%; width: 39%; height: 39%; object-fit: cover; border-radius: 50%; }
+@media (prefers-reduced-motion: no-preference) { .pu path { animation: run 4.4s linear 5; } }
+@keyframes run { 0% { stroke-dashoffset: 5; opacity: 1; } 55% { stroke-dashoffset: -100; opacity: 1; } 56%, 100% { stroke-dashoffset: -100; opacity: 0; } }
+.glance { background: var(--sand); }
+.glance dl { display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; gap: 1.4rem 2rem; padding-block: 2.1rem; }
+.glance dt { color: var(--soft); font-size: .9rem; }
+.glance dd { margin: 0; font: 450 1.35rem/1.3 var(--head); }
+.feature { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: clamp(2rem, 6vw, 5rem); width: min(100% - 2.75rem, 68rem); margin: clamp(4rem, 8vw, 6.5rem) auto 0; }
+.feature img { width: 100%; height: auto; border-radius: var(--round); }
+.ft > p:first-child { color: var(--rust); }
+.ft h2 { font-size: clamp(2.4rem, 5vw, 3.9rem); margin-top: .5rem; }
+.ft .big { margin-block: 1.1rem .9rem; }
+.ft p:not(.big):not(:first-child) { color: var(--soft); }
+.ft .btn { margin-top: 1.8rem; }
+
+/* things that open on click */
+summary { cursor: pointer; list-style: none; }
+summary::-webkit-details-marker { display: none; }
+.pm { position: relative; flex: none; width: .95rem; height: .95rem; }
+.pm::before, .pm::after { content: ""; position: absolute; left: 0; right: 0; top: calc(50% - 1px); height: 2px; background: currentColor; transition: transform .2s; }
+.pm::after { transform: rotate(90deg); }
+[open] > summary .pm::after { transform: none; }
+.ics { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.1rem; margin-top: 2.2rem; align-items: start; }
+.ic, .card, .row { background: var(--sand); border-radius: var(--round); transition: background .2s; }
+.ic:hover, .card:hover, .ic[open], .card[open] { background: #e5d0aa; }
+.ic summary { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1.5rem 1.5rem; min-height: 6.4rem; }
+.ic h3 { font-size: 1.45rem; }
+.ic p { color: var(--soft); font-size: .93rem; line-height: 1.6; padding: 0 1.5rem; }
+.ic ul { list-style: none; padding: 1rem 1.5rem 1.5rem; display: flex; flex-wrap: wrap; gap: .5rem; }
+.ic li { background: var(--card); border-radius: 2rem; padding: .3rem 1rem; font-size: .95rem; }
+.cards { display: grid; gap: .9rem; margin-top: 2.4rem; }
+.card summary { display: flex; justify-content: space-between; align-items: center; padding: 1.15rem 1.6rem; font: 450 1.4rem/1.3 var(--head); }
+.card .in { padding: 0 1.6rem 1.5rem; }
+
+/* about */
+.aboutg { display: grid; grid-template-columns: 17rem 1fr; gap: clamp(2rem, 6vw, 5rem); }
+.aboutg img { width: 100%; height: auto; border-radius: 50%; }
+.prose p + p, .card p + p { margin-top: 1.1rem; }
+.prose > p { max-width: 36em; }
+
+/* skills */
+.cf { margin-top: clamp(3.5rem, 7vw, 5rem); display: grid; grid-template-columns: 1fr 1fr; gap: .3rem 3rem; align-items: baseline; }
+.cf h2 { font-size: clamp(1.8rem, 3vw, 2.4rem); grid-row: span 2; }
+.cf .big { color: var(--rust); }
+.lab { background: var(--sand); }
+.lab .wrap > p { margin-top: 1rem; max-width: 36em; color: var(--soft); }
+.rc { display: grid; grid-template-columns: 1fr 1.7fr; gap: 2.5rem; margin-top: 2.4rem; }
+.ctl svg { width: 100%; max-width: 21rem; margin-bottom: 1.4rem; overflow: visible; }
+.ctl label { display: block; margin-top: 1.1rem; }
+.ctl output { float: right; font-weight: 700; }
+input[type=range] { display: block; width: 100%; height: 1.8rem; accent-color: var(--rust); cursor: pointer; }
+.scr, .scope { background: var(--green); color: var(--paper); display: flex; flex-direction: column; min-width: 0; overflow: hidden; }
+.scr { border-radius: var(--round); }
+#rc { width: 100%; height: 17rem; flex: 1; min-height: 0; }
+.keys { display: flex; flex-wrap: wrap; gap: .2rem 1.5rem; padding: 1.1rem 1.4rem .7rem; font-size: .93rem; }
+.keys span::before { content: ""; display: inline-block; width: 1.1rem; height: 3px; margin-right: .55rem; vertical-align: middle; background: var(--peach); }
+.keys .kr::before { background: var(--paper); }
+.scr dl { display: grid; grid-template-columns: repeat(3, 1fr); background: #1b352a; }
+.scr dl div { padding: .9rem 1.4rem; }
+.scr dt, .motors dt { color: #cbbfa6; font-size: .88rem; }
+.scr dd, .motors dd { margin: 0; font: 450 1.45rem/1.3 var(--head); }
+
+/* project */
+.project { padding-bottom: clamp(3.8rem, 8vw, 6.5rem); }
+.phead { padding-top: 2.2rem; }
+.phead > p { max-width: 36em; color: var(--soft); }
+.facts { display: flex; flex-wrap: wrap; gap: 1.1rem 3rem; margin-top: 2rem; }
+.facts dt { color: var(--soft); font-size: .9rem; }
+.facts dd { margin: 0; font: 450 1.25rem/1.35 var(--head); }
+.gap { margin-top: clamp(3.8rem, 7vw, 5.5rem); }
+.demo { display: grid; grid-template-columns: 1.75fr 1fr; margin-top: 1.8rem; }
+.floor { background: #fffdf8; border-radius: var(--round) 0 0 var(--round); overflow: hidden; }
+.scope { border-radius: 0 var(--round) var(--round) 0; }
+#sim { width: 100%; height: clamp(17rem, 32vw, 25rem); touch-action: pan-y; cursor: grab; }
+#sim.held { cursor: grabbing; }
+#scope { width: 100%; flex: 1 1 9rem; height: 9rem; min-height: 0; }
+.motors { display: grid; grid-template-columns: 1fr 1fr; background: #1b352a; }
+.motors div { padding: .8rem 1.4rem; }
+.motors .on { background: var(--peach); color: var(--ink); }
+.motors .on dt { color: var(--ink); }
+.bar { grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: start; gap: 1.5rem; margin-top: 1.2rem; }
+.bar p { max-width: 38em; color: var(--soft); font-size: .93rem; }
+#toggle { padding: .55rem 1.2rem; min-width: 6.4rem; }
+.how { margin-top: clamp(3.8rem, 7vw, 5.5rem); }
+ol { list-style: none; counter-reset: s; padding: 0; margin-top: 2rem; display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; }
+ol li { counter-increment: s; font-size: .95rem; color: var(--soft); }
+ol li::before { content: counter(s); display: grid; place-items: center; width: 2.6rem; height: 2.6rem; margin-bottom: 1rem; border-radius: 50%; background: var(--sand); color: var(--ink); font: 450 1.3rem/1 var(--head); }
+ol strong { display: block; font: 450 1.5rem/1.3 var(--head); color: var(--ink); margin-bottom: .3rem; }
+.shots { display: grid; grid-template-columns: 1fr 1.25fr; gap: 1.5rem 1.8rem; margin-block: 1.8rem 2.5rem; align-items: start; }
+.shots img { width: 100%; height: auto; border-radius: var(--round); }
+.f1 { grid-row: span 2; }
+.f1 img { aspect-ratio: 4 / 5.1; object-fit: cover; }
+.f3 img { aspect-ratio: 2.1; object-fit: cover; }
+figcaption { margin-top: .6rem; color: var(--soft); font-size: .9rem; }
+
+/* education */
+.edu .split { margin-bottom: 2.2rem; }
+#home .edu { padding-top: 0; }
+.rows { display: grid; gap: 1.1rem; }
+.row summary { display: grid; grid-template-columns: 9rem 1fr auto .95rem; gap: .4rem 1.8rem; align-items: center; padding: 1.3rem 1.9rem; min-height: 7.4rem; }
+.row .pm { grid-column: 4; }
+.row:hover, .row[open] { background: #e5d0aa; }
+.when { color: var(--soft); font-size: .95rem; }
+.row h3 { font-size: clamp(1.45rem, 3vw, 2rem); }
+.logos { display: flex; align-items: center; gap: 1.1rem; }
+.logos img { height: 4.6rem; width: auto; }
+.row .in { padding: 0 1.9rem 1.7rem 12.7rem; }
+.sub { color: var(--soft); font-size: .93rem; }
+
+/* contact */
+.links { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.1rem; }
+.links li > * { display: block; height: 100%; padding: 1.5rem 1.6rem; border-radius: var(--round); background: var(--sand); text-decoration: none; font: 450 1.3rem/1.4 var(--head); overflow-wrap: anywhere; transition: background .2s; }
+.links li > a:hover { background: #e5d0aa; color: var(--ink); }
+.links li > * > span { display: block; font: 400 .9rem/1.6 "Libre Baskerville", Georgia, serif; color: var(--soft); margin-bottom: .3rem; }
+.show { padding: .35rem 1rem; font-size: .95rem; background: var(--card); border-color: transparent; }
+.block > .cta { margin-top: 2.5rem; }
+.foot { background: var(--sand); padding-block: 2.2rem; }
+.lab + .foot, #skills { border: 0; }
+.foot .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .8rem 2rem; }
+.foot p:last-child { display: flex; gap: 1.6rem; }
+
+@media (max-width: 60rem) {
+  .hero { grid-template-columns: 1fr; padding-block: 2.8rem 0; min-height: 0; }
+  .chip { width: min(100%, 28rem); margin: 1rem auto -2.5rem; }
+  .demo, .rc { grid-template-columns: 1fr; }
+  .floor { border-radius: var(--round) var(--round) 0 0; }
+  .scope { border-radius: 0 0 var(--round) var(--round); }
+  #scope { flex: none; }
+  .ics, .glance dl, ol, .links { grid-template-columns: 1fr 1fr; }
+  .glance dl { justify-content: stretch; }
+}
+@media (max-width: 48rem) {
+  .feature, .aboutg, .cf, .shots { grid-template-columns: 1fr; }
+  .aboutg img { width: 11rem; }
+  .f1 img { aspect-ratio: 1; }
+  .bar { flex-direction: column; }
+  .row summary { grid-template-columns: 1fr .95rem; min-height: 0; padding: 1.4rem 1.5rem; }
+  .row summary > * { grid-column: 1; }
+  .row .pm { grid-column: 2; grid-row: 1; }
+  .row .in { padding: 0 1.5rem 1.5rem; }
+}
+@media (max-width: 34rem) {
+  .ics, ol, .links { grid-template-columns: 1fr; }
+  .ic summary { min-height: 0; }
+  .scr dl div { padding: .8rem .9rem; } .scr dd { font-size: 1.15rem; } .scr dt { font-size: .8rem; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap nav">
+  <a class="name" href="#home">Raian Ahsan</a>
+  <button id="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span><span></span><span></span></button>
+  <nav id="nav" aria-label="Pages" hidden><div class="wrap"><a href="#home"><strong>Home</strong><span>The short version</span></a><a href="#about"><strong>About</strong><span>Background and research interests</span></a><a href="#skills"><strong>Skills</strong><span>Tools, and a filter to play with</span></a><a href="#project"><strong>Project</strong><span>Analog Line Follower</span></a><a href="#education"><strong>Education</strong><span>IUT and Rajuk Uttara Model College</span></a><a href="#contact"><strong>Contact</strong><span>Email, WhatsApp and profiles</span></a></div></nav>
+</div></header>
+
+<main id="main">
+<section class="page" id="home">
+  <div class="board"><div class="wrap hero">
+    <div class="intro">
+      <h1 tabindex="-1">Z. M. Raian Ahsan</h1>
+      <p class="role">Electrical and electronic engineering undergraduate</p>
+      <p>I design, simulate and build circuits at the Islamic University of Technology, with a focus on electronics and power.</p>
+      <p class="cta"><a class="btn" href="#project">See my project</a><a class="btn line" href="#contact">Contact me</a></p>
+    </div>
+    <div class="chip"><svg viewBox="0 0 800 800" aria-hidden="true"><g class="tr"><path d="M550 295H590L711 174H1500"/><path d="M571 330H599L680 250H1500"/><path d="M582 365H608L648 325H1500"/><path d="M586 400H617L617 400H1500"/><path d="M582 435H608L648 475H1500"/><path d="M571 470H599L680 550H1500"/><path d="M550 505H590L711 626H1500"/><path d="M250 295H210L89 174H40"/><circle cx="40" cy="174" r="7"/><path d="M229 330H201L120 250H5"/><circle cx="5" cy="250" r="7"/><path d="M218 365H192L152 325H30"/><circle cx="30" cy="325" r="7"/><path d="M214 400H183L183 400H-15"/><circle cx="-15" cy="400" r="7"/><path d="M218 435H192L152 475H30"/><circle cx="30" cy="475" r="7"/><path d="M229 470H201L120 550H5"/><circle cx="5" cy="550" r="7"/><path d="M250 505H210L89 626H40"/><circle cx="40" cy="626" r="7"/><path d="M295 250V210L174 89V25"/><circle cx="174.25" cy="25" r="7"/><path d="M330 229V201L250 120V-20"/><circle cx="249.5" cy="-20" r="7"/><path d="M365 218V192L325 152V5"/><circle cx="324.75" cy="5" r="7"/><path d="M400 214V183L400 183V-40"/><circle cx="400.0" cy="-40" r="7"/><path d="M435 218V192L475 152V5"/><circle cx="475.25" cy="5" r="7"/><path d="M470 229V201L550 120V-20"/><circle cx="550.5" cy="-20" r="7"/><path d="M505 250V210L626 89V25"/><circle cx="625.75" cy="25" r="7"/><path d="M295 550V590L174 711V1100"/><path d="M330 571V599L250 680V1100"/><path d="M365 582V608L325 648V1100"/><path d="M400 586V617L400 617V1100"/><path d="M435 582V608L475 648V1100"/><path d="M470 571V599L550 680V1100"/><path d="M505 550V590L626 711V1100"/></g><g class="pu"><path d="M571 330H599L680 250H1500" pathLength="100" style="animation-delay:0.00s"/><path d="M582 435H608L648 475H1500" pathLength="100" style="animation-delay:0.55s"/><path d="M550 505H590L711 626H1500" pathLength="100" style="animation-delay:1.10s"/><path d="M218 365H192L152 325H30" pathLength="100" style="animation-delay:1.65s"/><path d="M229 470H201L120 550H5" pathLength="100" style="animation-delay:2.20s"/><path d="M435 218V192L475 152V5" pathLength="100" style="animation-delay:2.75s"/><path d="M365 582V608L325 648V1100" pathLength="100" style="animation-delay:3.30s"/><path d="M470 571V599L550 680V1100" pathLength="100" style="animation-delay:3.85s"/></g><g class="pi"><rect x="530" y="288" width="22" height="14" rx="3"/><rect x="248" y="288" width="22" height="14" rx="3"/><rect x="288" y="248" width="14" height="22" rx="3"/><rect x="288" y="530" width="14" height="22" rx="3"/><rect x="551" y="323" width="22" height="14" rx="3"/><rect x="227" y="323" width="22" height="14" rx="3"/><rect x="323" y="227" width="14" height="22" rx="3"/><rect x="323" y="551" width="14" height="22" rx="3"/><rect x="562" y="358" width="22" height="14" rx="3"/><rect x="216" y="358" width="22" height="14" rx="3"/><rect x="358" y="216" width="14" height="22" rx="3"/><rect x="358" y="562" width="14" height="22" rx="3"/><rect x="566" y="393" width="22" height="14" rx="3"/><rect x="212" y="393" width="22" height="14" rx="3"/><rect x="393" y="212" width="14" height="22" rx="3"/><rect x="393" y="566" width="14" height="22" rx="3"/><rect x="562" y="428" width="22" height="14" rx="3"/><rect x="216" y="428" width="22" height="14" rx="3"/><rect x="428" y="216" width="14" height="22" rx="3"/><rect x="428" y="562" width="14" height="22" rx="3"/><rect x="551" y="463" width="22" height="14" rx="3"/><rect x="227" y="463" width="22" height="14" rx="3"/><rect x="463" y="227" width="14" height="22" rx="3"/><rect x="463" y="551" width="14" height="22" rx="3"/><rect x="530" y="498" width="22" height="14" rx="3"/><rect x="248" y="498" width="22" height="14" rx="3"/><rect x="498" y="248" width="14" height="22" rx="3"/><rect x="498" y="530" width="14" height="22" rx="3"/></g><circle class="disc" cx="400" cy="400" r="172"/></svg><img src="https://github.com/raian-ahsan.png?size=460" width="475" height="475" alt="Portrait of Raian Ahsan"></div>
+  </div></div>
+  <div class="glance"><dl class="wrap">
+    <div><dt>Studying</dt><dd>B.Sc. in EEE at IUT</dd></div>
+    <div><dt>Interested in</dt><dd>Power electronics and renewables</dd></div>
+    <div><dt>Competitive programming</dt><dd>Expert on Codeforces</dd></div>
+    <div><dt>Aiming for</dt><dd>Graduate research</dd></div>
+  </dl></div>
+  <div class="feature">
+    <img src="https://raw.githubusercontent.com/raian-ahsan/analog-line-follower/main/robot.jpg" width="980" height="980" alt="The Analog Line Follower robot">
+    <div class="ft">
+      <p>Featured project</p>
+      <h2>Analog Line Follower</h2>
+      <p class="big">A robot that follows a black line with no microcontroller and no code.</p>
+      <p>Two light sensors, one LM358 and two transistors make every steering decision in hardware. The project page has a simulation you can drag around while its signals are plotted live.</p>
+      <a class="btn" href="#project">Run the simulation</a>
+    </div>
+  </div>
+  <div class="wrap block"><div class="split"><h2>Skills and expertise</h2><a href="#skills">All skills, and a filter to play with</a></div><div class="ics"><details class="ic"><summary><h3>Circuit simulation</h3><span class="pm"></span></summary><p>Testing a design before building it</p><ul><li>PSpice</li><li>Proteus</li><li>PSIM</li></ul></details><details class="ic"><summary><h3>Modelling</h3><span class="pm"></span></summary><p>Computation and system models</p><ul><li>MATLAB</li><li>Simulink</li></ul></details><details class="ic"><summary><h3>Programming</h3><span class="pm"></span></summary><p>Algorithms, problem solving and embedded work</p><ul><li>C</li><li>Arduino</li></ul></details><details class="ic"><summary><h3>Data and plotting</h3><span class="pm"></span></summary><p>Analysing results and presenting them clearly</p><ul><li>Origin</li><li>Excel</li></ul></details></div></div>
+  <div class="edu"><div class="wrap split"><h2>Education</h2></div><div class="wrap rows">
+    <details class="row"><summary><span class="when">2025 to present</span><h3>Islamic University of Technology</h3><span class="logos"><img src="https://www.iutoic-dhaka.edu/uploads/img/1554797308.png" width="145" height="212" alt="IUT logo" onerror="this.remove()"><img src="https://www.iutoic-dhaka.edu/uploads/img/1601362099_1582.png" width="161" height="161" alt="OIC logo" onerror="this.remove()"></span><span class="pm"></span></summary><div class="in"><p>B.Sc. in Electrical and Electronic Engineering</p><p class="sub">A subsidiary organ of the Organisation of Islamic Cooperation (OIC)</p></div></details>
+    <details class="row"><summary><span class="when">2018 to 2024</span><h3>Rajuk Uttara Model College</h3><span class="pm"></span></summary><div class="in"><p>Secondary and higher secondary education, class 6 to 12</p><p class="sub">Served as a Form Sergeant</p></div></details>
+  </div></div>
+</section>
+
+<section class="page" id="about">
+  <div class="board phero"><div class="wrap"><h1 tabindex="-1">About me</h1><p class="big">I like finding out why a circuit behaves the way it does.</p></div></div>
+  <div class="wrap aboutg">
+    <img src="https://github.com/raian-ahsan.png?size=460" width="475" height="475" alt="Portrait of Raian Ahsan">
+    <div class="prose">
+      <p class="big">First on paper, then in simulation, then on a breadboard.</p>
+      <p>I am an undergraduate in Electrical and Electronic Engineering at the Islamic University of Technology in Bangladesh. I am most interested in electronics and power, and I plan to continue into graduate research after my degree.</p>
+      <p>I also enjoy competitive programming in C, and hold the Expert title on Codeforces.</p>
+      <p>I am always glad to connect with fellow engineers and researchers.</p>
+      <div class="cards">
+        <details class="card"><summary>Research interests<span class="pm"></span></summary><div class="in"><p><strong>Power electronics.</strong> Converters, switching devices and how to control them.</p><p><strong>Power systems and renewable energy.</strong> Bringing renewable sources into the grid reliably.</p></div></details>
+        <details class="card"><summary>Courses<span class="pm"></span></summary><div class="in"><p><strong>Quantum Method Course.</strong> A four-day programme on mind development and self-improvement. Quantum Foundation, Dhaka, May 2017.</p></div></details>
+      </div>
+      <p class="cta"><a class="btn dark" href="Raian_Ahsan_CV.pdf" download>Download my CV</a><a class="btn out" href="#skills">See my skills</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="page" id="skills">
+  <div class="board phero"><div class="wrap"><h1 tabindex="-1">Skills</h1><p class="big">The tools I use to design, simulate, program and present my work.</p></div></div>
+  <div class="wrap block"><h2>Areas I work in</h2><div class="ics"><details class="ic"><summary><h3>Circuit simulation</h3><span class="pm"></span></summary><p>Testing a design before it reaches the breadboard</p><ul><li>PSpice</li><li>Proteus</li><li>PSIM</li></ul></details><details class="ic"><summary><h3>Modelling</h3><span class="pm"></span></summary><p>Computation and system models</p><ul><li>MATLAB</li><li>Simulink</li></ul></details><details class="ic"><summary><h3>Programming</h3><span class="pm"></span></summary><p>Algorithms, problem solving and embedded work</p><ul><li>C</li><li>Arduino</li></ul></details><details class="ic"><summary><h3>Data and plotting</h3><span class="pm"></span></summary><p>Analysing results and presenting them clearly</p><ul><li>Origin</li><li>Excel</li></ul></details></div>
+    <div class="cf"><h2>Competitive programming</h2><p class="big">Expert on Codeforces</p><p>I solve algorithmic problems in C against the clock.</p></div>
+  </div>
+  <div class="lab"><div class="wrap">
+    <h2>Try a circuit: RC low-pass filter</h2>
+    <p>Change the parts and watch the output shrink and lag behind the input as the signal passes the cutoff frequency.</p>
+    <div class="rc">
+      <div class="ctl">
+        <svg viewBox="0 0 320 130" role="img" aria-label="A resistor in series, followed by a capacitor to ground"><g fill="none" stroke="#1a1714" stroke-width="3"><path d="M20 30H70l7-12 12 24 12-24 12 24 12-24 12 24 7-12H300M215 30V68M190 68H240M190 80H240M215 80V112M197 112H233M204 119H226M211 126H219"/></g><g fill="#1a1714" font-family="Libre Baskerville" font-size="14"><text x="101" y="66">R</text><text x="250" y="80">C</text><text x="8" y="16">In</text><text x="282" y="16">Out</text></g><circle cx="20" cy="30" r="5" fill="#d9622b"/><circle cx="300" cy="30" r="5" fill="#234234"/></svg>
+        <label>Resistance <output id="or"></output><input id="r" type="range" min="2" max="5" step="0.01" value="3"></label>
+        <label>Capacitance <output id="oc"></output><input id="c" type="range" min="-9" max="-6" step="0.01" value="-7"></label>
+        <label>Signal frequency <output id="of"></output><input id="f" type="range" min="1" max="5" step="0.01" value="3.2"></label>
+      </div>
+      <div class="scr">
+        <div class="keys"><span class="kl">Input</span><span class="kr">Output</span></div>
+        <canvas id="rc" role="img" aria-label="Input and output waveforms of the filter"></canvas>
+        <dl><div><dt>Cutoff</dt><dd id="fc"></dd></div><div><dt>Output level</dt><dd id="gn"></dd></div><div><dt>Phase lag</dt><dd id="ph"></dd></div></dl>
+      </div>
+    </div>
+  </div></div>
+</section>
+
+<section class="page project" id="project"><div class="board phero"><div class="wrap"><h1 tabindex="-1">Analog Line Follower</h1><p class="big">A robot that follows a black line with no microcontroller and no code.</p></div></div>
+  <div class="wrap phead">
+    <p>Every steering decision is made in hardware, by one LM358 and two transistors. Below, you can run it, read its signals, and see the real build.</p>
+    <dl class="facts">
+      <div><dt>Built for</dt><dd>Electronics I Lab, IUT</dd></div>
+      <div><dt>Completed</dt><dd>September 2026</dd></div>
+      <div><dt>Work</dt><dd>Team project</dd></div>
+      <div><dt>Supply</dt><dd>3.7 V Li-ion cell</dd></div>
+    </dl>
+  </div>
+
+  <div class="wrap"><h2 class="gap">Run it yourself</h2></div>
+  <div class="wrap demo">
+    <div class="floor"><canvas id="sim" role="img" aria-label="Simulation of a small robot steering itself along a black line"></canvas></div>
+    <div class="scope">
+      <div class="keys"><span class="kl">Left sensor</span><span class="kr">Right sensor</span></div>
+      <canvas id="scope" role="img" aria-label="Live graph of the two sensor signals"></canvas>
+      <dl class="motors"><div id="ml"><dt>Left motor</dt><dd>Off</dd></div><div id="mr"><dt>Right motor</dt><dd>Off</dd></div></dl>
+    </div>
+    <div class="bar"><p>This is a simplified simulation. Drag the robot off the line, let go, and watch the signals as it finds its way back.</p><button id="toggle" type="button">Pause</button></div>
+  </div>
+
+  <div class="wrap how">
+    <h2>From light to steering</h2>
+    <ol>
+      <li><strong>Sense</strong>A white LED lights the floor. A black line reflects less, so the resistance of the light sensor rises.</li>
+      <li><strong>Convert</strong>A resistor network with a 10 kΩ potentiometer turns that change into a voltage.</li>
+      <li><strong>Compare</strong>The LM358 compares the left voltage with the right one.</li>
+      <li><strong>Drive</strong>Each output switches a BC547 transistor, which switches one motor.</li>
+    </ol>
+  </div>
+
+  <div class="wrap"><h2 class="gap">The real build</h2></div>
+  <div class="wrap shots">
+    <figure class="f1"><img src="https://raw.githubusercontent.com/raian-ahsan/analog-line-follower/main/robot.jpg" width="980" height="980" loading="lazy" alt="The finished robot, with a breadboard and Li-ion cell on a chassis with two driven wheels"><figcaption>The finished robot</figcaption></figure>
+    <figure class="f2"><img src="https://raw.githubusercontent.com/raian-ahsan/analog-line-follower/main/circuit.png" width="1378" height="714" loading="lazy" alt="Proteus schematic with two sensor networks, an LM358 and two BC547 transistors"><figcaption>Schematic in Proteus, with LEDs in place of the motors</figcaption></figure>
+    <figure class="f3"><img src="https://raw.githubusercontent.com/raian-ahsan/analog-line-follower/main/breadboard.jpg" width="983" height="620" loading="lazy" alt="Close view of the sensor and comparator circuit on a breadboard"><figcaption>Sensor and comparator stage under test</figcaption></figure>
+  </div>
+  <div class="wrap"><a class="btn dark" href="https://github.com/raian-ahsan/analog-line-follower">View the project on GitHub</a></div>
+</section>
+
+<section class="page" id="education">
+  <div class="board phero"><div class="wrap"><h1 tabindex="-1">Education</h1><p class="big">From Uttara to Board Bazar.</p></div></div>
+  <div class="edu"><div class="wrap rows">
+    <details class="row"><summary><span class="when">2025 to present</span><h3>Islamic University of Technology</h3><span class="logos"><img src="https://www.iutoic-dhaka.edu/uploads/img/1554797308.png" width="145" height="212" alt="IUT logo" onerror="this.remove()"><img src="https://www.iutoic-dhaka.edu/uploads/img/1601362099_1582.png" width="161" height="161" alt="OIC logo" onerror="this.remove()"></span><span class="pm"></span></summary><div class="in"><p>B.Sc. in Electrical and Electronic Engineering</p><p class="sub">A subsidiary organ of the Organisation of Islamic Cooperation (OIC)</p></div></details>
+    <details class="row"><summary><span class="when">2018 to 2024</span><h3>Rajuk Uttara Model College</h3><span class="pm"></span></summary><div class="in"><p>Secondary and higher secondary education, class 6 to 12</p><p class="sub">Served as a Form Sergeant</p></div></details>
+  </div></div>
+</section>
+
+<section class="page" id="contact">
+  <div class="board phero"><div class="wrap"><h1 tabindex="-1">Contact</h1><p class="big">Working on something in electronics or power? I would be glad to hear about it.</p></div></div>
+  <div class="wrap block"><ul class="links">
+      <li><span class="ln"><span>Email</span><button class="show" type="button" data-k="m" data-v="ude.akahd-tui@nashanaiar">Show email</button></span></li>
+      <li><span class="ln"><span>WhatsApp</span><button class="show" type="button" data-k="w" data-v="848068 2971 088+">Show number</button></span></li>
+      <li><a href="https://www.linkedin.com/in/raian-ahsan"><span>LinkedIn</span>raian-ahsan</a></li>
+      <li><a href="https://github.com/raian-ahsan"><span>GitHub</span>raian-ahsan</a></li>
+      <li><a href="https://orcid.org/0009-0004-7334-6034"><span>ORCID</span>0009-0004-7334-6034</a></li>
+      <li><span class="ln"><span>Location</span>Dhaka, Bangladesh</span></li>
+    </ul><p class="cta"><a class="btn dark" href="Raian_Ahsan_CV.pdf" download>Download my CV</a></p></div>
+</section>
+</main>
+
+<footer class="board foot"><div class="wrap">
+  <p class="name">Z. M. Raian Ahsan</p>
+  <p><a href="https://www.linkedin.com/in/raian-ahsan">LinkedIn</a><a href="https://github.com/raian-ahsan">GitHub</a><a href="https://orcid.org/0009-0004-7334-6034">ORCID</a></p>
+</div></footer>
+<script>
+// A simplified line follower. Two sensors, one comparison, two motors, one scope.
+(() => {
+  const cv = document.getElementById("sim"), btn = document.getElementById("toggle");
+  const g = cv.getContext("2d");
+  const LINE = 13, BASE = 30, NOSE = 27, GAP = 11, SPEED = 110, LAG = 0.045;
+  const sc = document.getElementById("scope"), q = sc.getContext("2d");
+  const ml = document.getElementById("ml"), mr = document.getElementById("mr");
+  const log = []; let SW, SH, tick = 0, sl = 0, sr = 0;
+  let W, H, pts = [], bot = null, held = false, seen = true, last = 0;
+  let running = !matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  function build() {
+    const r = cv.getBoundingClientRect(), d = Math.min(devicePixelRatio || 1, 2);
+    W = r.width; H = r.height;
+    cv.width = W * d; cv.height = H * d;
+    g.setTransform(d, 0, 0, d, 0, 0);
+    const z = sc.getBoundingClientRect(); SW = z.width; SH = z.height;
+    sc.width = SW * d; sc.height = SH * d; q.setTransform(d, 0, 0, d, 0, 0);
+    const a = Math.min(W * 0.44, W / 2 - 50, 620), b = H * 0.29, n = 700;
+    pts = [];
+    for (let i = 0; i < n; i++) {
+      const t = (i / n) * Math.PI * 2;
+      const wide = W > 560, wave = wide ? 3 : 1;
+      pts.push([W / 2 + a * Math.cos(t), H / 2 + b * Math.sin(t) + H * (wide ? 0.1 : 0.05) * Math.sin(wave * t + 0.6)]);
+    }
+    place(Math.round(n * 0.6));
+    draw();
+  }
+  function place(i) {
+    const p = pts[i], q = pts[(i + 4) % pts.length];
+    const h = Math.atan2(q[1] - p[1], q[0] - p[0]);
+    bot = { x: p[0] - NOSE * Math.cos(h), y: p[1] - NOSE * Math.sin(h), h, l: 0, r: 0 };
+  }
+  const sensor = s => [
+    bot.x + NOSE * Math.cos(bot.h) - s * GAP * Math.sin(bot.h),
+    bot.y + NOSE * Math.sin(bot.h) + s * GAP * Math.cos(bot.h)];
+  // 0 on white, 1 on the centre of the line
+  function dark([x, y]) {
+    let m = 1e9;
+    for (const p of pts) m = Math.min(m, (p[0] - x) ** 2 + (p[1] - y) ** 2);
+    return Math.max(0, 1 - Math.sqrt(m) / (LINE * 1.1));
+  }
+  function step(dt) {
+    // Light sensors respond slowly, which is why the robot weaves.
+    const f = Math.min(1, dt / LAG);
+    sl += (dark(sensor(-1)) - sl) * f; sr += (dark(sensor(1)) - sr) * f;
+    const diff = sl - sr, blank = sl < 0.02 && sr < 0.02;
+    log.push([sl, sr]); if (log.length > 900) log.shift();
+    // The darker side wins, and the opposite motor swings the robot towards it.
+    const left = blank || diff < 0 ? 1 : 0, right = blank || diff >= 0 ? 1 : 0;
+    const k = Math.min(1, dt * 18);
+    bot.l += (left - bot.l) * k; bot.r += (right - bot.r) * k;
+    const v = SPEED * (bot.l + bot.r) / 2;
+    bot.h += SPEED * (bot.l - bot.r) / BASE * dt;
+    bot.x += v * Math.cos(bot.h) * dt; bot.y += v * Math.sin(bot.h) * dt;
+    const m = 20;
+    if (bot.x < m || bot.x > W - m || bot.y < m || bot.y > H - m) {
+      bot.x = Math.min(W - m, Math.max(m, bot.x)); bot.y = Math.min(H - m, Math.max(m, bot.y));
+      bot.h = Math.atan2(H / 2 - bot.y, W / 2 - bot.x);
+    }
+  }
+  function box(x, y, w, h, c) { g.fillStyle = c; g.beginPath(); g.roundRect(x, y, w, h, 3); g.fill(); }
+  function draw() {
+    g.clearRect(0, 0, W, H);
+    g.beginPath(); pts.forEach((p, i) => i ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1]));
+    g.closePath(); g.lineWidth = LINE; g.lineJoin = "round"; g.strokeStyle = "#1a1714"; g.stroke();
+    g.save(); g.translate(bot.x, bot.y); g.rotate(bot.h);
+    box(-10, -BASE / 2 - 8, 20, 8, bot.l > 0.5 ? "#ff9a62" : "#6b625a");
+    box(-10, BASE / 2, 20, 8, bot.r > 0.5 ? "#ff9a62" : "#6b625a");
+    box(-20, -BASE / 2, 44, BASE, "#234234");
+    box(-13, -7, 22, 14, "#fff");
+    for (const s of [-1, 1]) {
+      g.beginPath(); g.arc(NOSE, s * GAP, 5, 0, 7); g.fillStyle = "#fff"; g.fill();
+      g.lineWidth = 2.5; g.strokeStyle = "#d9622b"; g.stroke();
+    }
+    g.restore();
+  }
+  function plot() {
+    q.clearRect(0, 0, SW, SH);
+    q.strokeStyle = "#345546"; q.lineWidth = 1; q.beginPath();
+    for (let i = 1; i < 8; i++) { q.moveTo(SW * i / 8, 0); q.lineTo(SW * i / 8, SH); }
+    for (let i = 1; i < 4; i++) { q.moveTo(0, SH * i / 4); q.lineTo(SW, SH * i / 4); }
+    q.stroke();
+    [["#ff9a62", 0], ["#f7ead7", 1]].forEach(([c, k]) => {
+      q.strokeStyle = c; q.lineWidth = 2; q.beginPath();
+      log.forEach((v, i) => { const x = SW * i / 900, y = SH * (k ? 0.92 : 0.44) - v[k] * SH * 0.36; i ? q.lineTo(x, y) : q.moveTo(x, y); });
+      q.stroke();
+    });
+    if (tick++ % 6 === 0) for (const [el, v] of [[ml, bot.l], [mr, bot.r]]) {
+      const on = running && !held && v > 0.5; el.classList.toggle("on", on); el.lastElementChild.textContent = on ? "On" : "Off";
+    }
+  }
+  function loop(t) {
+    let dt = Math.min(0.05, (t - last) / 1000); last = t;
+    if (!W) return requestAnimationFrame(loop);
+    if (running && seen && !held) for (let i = 0; i < 3; i++) step(dt / 3);
+    if (seen) { draw(); plot(); }
+    requestAnimationFrame(loop);
+  }
+  const at = e => { const r = cv.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
+  cv.addEventListener("pointerdown", e => {
+    const [x, y] = at(e);
+    if (Math.hypot(x - bot.x, y - bot.y) > 45) return;
+    held = true; cv.setPointerCapture(e.pointerId); cv.classList.add("held");
+  });
+  cv.addEventListener("pointermove", e => { if (held) [bot.x, bot.y] = at(e); });
+  for (const n of ["pointerup", "pointercancel"]) cv.addEventListener(n, () => { held = false; cv.classList.remove("held"); });
+  cv.addEventListener("touchstart", e => {
+    const r = cv.getBoundingClientRect(), t = e.touches[0];
+    if (Math.hypot(t.clientX - r.left - bot.x, t.clientY - r.top - bot.y) <= 45) e.preventDefault();
+  }, { passive: false });
+  const label = () => { btn.textContent = running ? "Pause" : "Play"; };
+  btn.addEventListener("click", () => { running = !running; label(); });
+  new IntersectionObserver(([e]) => { seen = e.isIntersecting; }).observe(cv);
+  addEventListener("page", () => { if (cv.offsetWidth && !W) build(); });
+  let w0 = innerWidth;
+  addEventListener("resize", () => { if (innerWidth !== w0) { w0 = innerWidth; if (cv.offsetWidth) build(); else W = 0; } });
+  if (cv.offsetWidth) build(); label(); requestAnimationFrame(loop);
+})();
+</script>
+<script>
+// Pages: each section is shown on its own, and the address keeps its name.
+(() => {
+  const pages = [...document.querySelectorAll(".page")], links = [...document.querySelectorAll("#nav a")];
+  const menu = document.getElementById("menu"), nav = document.getElementById("nav"), base = "Z. M. Raian Ahsan";
+  document.documentElement.classList.add("js");
+  function set(open) { nav.hidden = !open; menu.setAttribute("aria-expanded", String(open)); }
+  function show(first) {
+    const id = location.hash.slice(1);
+    if (id === "main") return;
+    const now = pages.find(p => p.id === id) || pages[0];
+    pages.forEach(p => p.classList.toggle("now", p === now));
+    links.forEach(a => a.hash === "#" + now.id ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
+    const h = now.querySelector("h1");
+    document.title = now.id === "home" ? base + " | EEE undergraduate at IUT" : h.textContent + " | " + base;
+    set(false); scrollTo({ top: 0, behavior: "instant" });
+    if (!first) h.focus({ preventScroll: true });
+    dispatchEvent(new Event("page"));
+  }
+  document.querySelector(".skip").addEventListener("click", e => { e.preventDefault(); document.querySelector(".now h1").focus(); });
+  menu.addEventListener("click", () => set(nav.hidden));
+  nav.addEventListener("click", e => { if (e.target.closest("a")) set(false); });
+  addEventListener("keydown", e => { if (e.key === "Escape" && !nav.hidden) { set(false); menu.focus(); } });
+  document.addEventListener("click", e => { if (!e.target.closest(".top")) set(false); });
+
+  // Email and WhatsApp stay out of the page source until someone asks for them.
+  for (const b of document.querySelectorAll(".show")) b.addEventListener("click", () => {
+    const v = [...b.dataset.v].reverse().join(""), a = document.createElement("a");
+    a.textContent = v; a.href = b.dataset.k === "m" ? "mailto:" + v : "https://wa.me/" + v.replace(/\D/g, "");
+    b.replaceWith(a); a.focus();
+  });
+  addEventListener("hashchange", () => show(false));
+
+  // RC low-pass filter
+  const $ = i => document.getElementById(i), cv = $("rc"), g = cv.getContext("2d");
+  const si = (v, u) => { const [k, p] = v >= 1e6 ? [1e6, "M"] : v >= 1e3 ? [1e3, "k"] : v >= 1 ? [1, ""] : v >= 1e-3 ? [1e-3, "m"] : v >= 0.9995e-6 ? [1e-6, "\u00b5"] : [1e-9, "n"]; return Number((v / k).toPrecision(3)) + " " + p + u; };
+  function rc() {
+    const R = 10 ** $("r").value, C = 10 ** $("c").value, f = 10 ** $("f").value;
+    const fc = 1 / (2 * Math.PI * R * C), x = f / fc, gain = 1 / Math.sqrt(1 + x * x), lag = Math.atan(x);
+    $("or").textContent = si(R, "\u03a9"); $("oc").textContent = si(C, "F"); $("of").textContent = si(f, "Hz");
+    $("fc").textContent = si(fc, "Hz"); $("gn").textContent = (gain * 100).toFixed(gain < 0.1 ? 1 : 0) + "%"; $("ph").textContent = (lag * 180 / Math.PI).toFixed(0) + "\u00b0";
+    const b = cv.getBoundingClientRect(), d = Math.min(devicePixelRatio || 1, 2), W = b.width, H = b.height;
+    if (!W) return;
+    cv.width = W * d; cv.height = H * d; g.setTransform(d, 0, 0, d, 0, 0);
+    g.strokeStyle = "#345546"; g.beginPath();
+    for (let i = 1; i < 10; i++) { g.moveTo(W * i / 10, 0); g.lineTo(W * i / 10, H); }
+    for (let i = 1; i < 6; i++) { g.moveTo(0, H * i / 6); g.lineTo(W, H * i / 6); }
+    g.stroke(); g.lineWidth = 3;
+    for (const [c, a, p] of [["#ff9a62", 1, 0], ["#f7ead7", gain, lag]]) {
+      g.strokeStyle = c; g.beginPath();
+      for (let i = 0; i <= W; i += 2) g.lineTo(i, H / 2 - a * H * 0.4 * Math.sin(i / W * Math.PI * 5 - p));
+      g.stroke();
+    }
+  }
+  for (const i of ["r", "c", "f"]) $(i).addEventListener("input", rc);
+  addEventListener("page", rc); addEventListener("resize", rc);
+  show(true); rc();
+})();
+</script>
+</body>
+</html>
